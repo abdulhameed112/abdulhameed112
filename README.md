@@ -1,16 +1,24 @@
-## Hi there 👋
+# Abdul Hameed Ansari Mohammed
 
-<!--
-**abdulhameed112/abdulhameed112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Principal Site Reliability Engineer | Cloud DevOps Engineer
 
-Here are some ideas to get you started:
+Atlanta, GA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn: https://www.linkedin.com/in/abdul-m-b46016134/
+
+## Experience
+
+- Corpay since Jun 2023
+- HSBC Feb 2020-May 2023 Hyderabad
+
+## Skills
+
+AWS, Azure, GCP, Kubernetes, Terraform, Jenkins, Ansible, Dynatrace, Python, Shell, Linux
+
+## Certifications
+
+AWS Certified DevOps Engineer Feb 2025
+
+## Education
+
+Trine Masters Engineering Management, Osmania Bachelors EEE
